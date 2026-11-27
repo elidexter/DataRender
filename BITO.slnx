@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BITO/OpenDash.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
